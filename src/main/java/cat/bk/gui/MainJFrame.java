@@ -37,7 +37,7 @@ public class MainJFrame extends javax.swing.JFrame {
 
         digitalWatchBean1.setAlarmEnabled(true);
         digitalWatchBean1.setAlarmHour(20);
-        digitalWatchBean1.setAlarmMinute(13);
+        digitalWatchBean1.setAlarmMinute(15);
         digitalWatchBean1.setAlarmText("Ring ring!!!");
         digitalWatchBean1.addAlarmListener(this::digitalWatchBean1CatchAlarm);
 
@@ -45,17 +45,17 @@ public class MainJFrame extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(176, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(170, 170, 170)
                 .addComponent(digitalWatchBean1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(167, 167, 167))
+                .addContainerGap(134, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(119, 119, 119)
+                .addGap(123, 123, 123)
                 .addComponent(digitalWatchBean1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(162, Short.MAX_VALUE))
+                .addContainerGap(158, Short.MAX_VALUE))
         );
 
         pack();
